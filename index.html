@@ -1,0 +1,979 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Sri Shiddhi Vinayak Jewellers - Varanasi</title>
+<meta name="description" content="Sri Shiddhi Vinayak Jewellers - Premium Gold, Diamond & Silver Jewellery Store in Shivpur, Varanasi. 5-star rated with 223 reviews.">
+<meta name="keywords" content="jewellers varanasi, gold jewellery varanasi, shiddhi vinayak jewellers, shivpur jewellers, bridal jewellery varanasi">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+:root {
+--amber-50: #fffbeb;
+--amber-100: #fef3c7;
+--amber-200: #fde68a;
+--amber-300: #fcd34d;
+--amber-400: #fbbf24;
+--amber-500: #f59e0b;
+--amber-600: #d97706;
+--amber-700: #b45309;
+--amber-800: #92400e;
+--amber-900: #78350f;
+--amber-950: #451a03;
+--green-50: #f0fdf4;
+--green-100: #dcfce7;
+--green-500: #22c55e;
+--green-600: #16a34a;
+--green-900: #14532d;
+--orange-900: #7c2d12;
+}
+html { scroll-behavior: smooth; }
+body {
+font-family: "Poppins", sans-serif;
+overflow-x: hidden;
+color: #1f2937;
+}
+.font-playfair { font-family: "Playfair Display", serif; }
+/* Scrollbar */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #fef3c7; }
+::-webkit-scrollbar-thumb { background: #b45309; border-radius: 9999px; }
+::-webkit-scrollbar-thumb:hover { background: #92400e; }
+/* Marquee */
+@keyframes marquee {
+0% { transform: translateX(0%); }
+100% { transform: translateX(-33.33%); }
+}
+.animate-marquee { animation: marquee 20s linear infinite; }
+@keyframes bounce {
+0%, 100% { transform: translateY(0) translateX(-50%); }
+50% { transform: translateY(-8px) translateX(-50%); }
+}
+/* ── NAVBAR ── */
+#navbar {
+position: fixed; top: 0; left: 0; right: 0; z-index: 50;
+transition: background 0.3s, box-shadow 0.3s;
+}
+#navbar.scrolled { background: #fff; box-shadow: 0 4px 20px rgba(0,0,0,0.08); }
+.nav-inner {
+max-width: 1152px; margin: 0 auto;
+padding: 12px 16px;
+display: flex; align-items: center; justify-content: space-between;
+}
+.nav-logo { display: flex; align-items: center; gap: 8px; text-decoration: none; }
+.nav-logo-img {
+width: 40px; height: 40px; border-radius: 50%;
+border: 2px solid var(--amber-600);
+background: var(--amber-50);
+display: flex; align-items: center; justify-content: center;
+overflow: hidden; font-size: 20px;
+}
+.nav-logo-img img { width: 100%; height: 100%; object-fit: cover; }
+.nav-brand-name {
+font-family: "Playfair Display", serif;
+font-weight: 700; font-size: 14px; line-height: 1.2;
+color: white; transition: color 0.3s;
+}
+.nav-brand-sub { font-size: 12px; color: #fde68a; transition: color 0.3s; }
+#navbar.scrolled .nav-brand-name { color: var(--amber-800); }
+#navbar.scrolled .nav-brand-sub { color: var(--amber-600); }
+.nav-links { display: none; align-items: center; gap: 24px; }
+@media (min-width: 768px) { .nav-links { display: flex; } }
+.nav-links a {
+font-size: 14px; font-weight: 500; text-decoration: none;
+color: white; transition: color 0.2s;
+}
+#navbar.scrolled .nav-links a { color: #374151; }
+.nav-links a:hover { color: var(--amber-500); }
+.nav-wa-btn {
+background: var(--amber-600); color: white;
+font-size: 14px; font-weight: 500;
+padding: 8px 18px; border-radius: 9999px;
+text-decoration: none; transition: background 0.2s;
+}
+.nav-wa-btn:hover { background: var(--amber-700); }
+.hamburger {
+display: flex; background: none; border: none; cursor: pointer;
+padding: 8px; color: white;
+}
+#navbar.scrolled .hamburger { color: var(--amber-800); }
+@media (min-width: 768px) { .hamburger { display: none; } }
+/* Mobile Menu */
+#mobile-menu {
+background: white; overflow: hidden;
+max-height: 0; opacity: 0;
+transition: max-height 0.3s ease, opacity 0.3s ease;
+}
+#mobile-menu.open { max-height: 400px; opacity: 1; }
+.mobile-menu-inner {
+padding: 12px 16px;
+display: flex; flex-direction: column; gap: 12px;
+border-top: 1px solid var(--amber-100);
+}
+.mobile-menu-inner a {
+text-decoration: none; font-weight: 500;
+color: #374151; padding: 8px 0;
+border-bottom: 1px solid #f3f4f6;
+transition: color 0.2s;
+}
+.mobile-menu-inner a:hover { color: var(--amber-600); }
+.mobile-wa-btn {
+background: var(--green-500); color: white;
+text-align: center; padding: 12px; border-radius: 9999px;
+font-weight: 500; text-decoration: none; margin-top: 4px;
+transition: background 0.2s;
+}
+.mobile-wa-btn:hover { background: var(--green-600); }
+/* ── ANNOUNCEMENT BAR ── */
+.announcement-bar {
+background: var(--amber-700); color: white;
+padding: 8px 0; overflow: hidden;
+}
+.marquee-track { display: flex; white-space: nowrap; }
+.marquee-track span { margin: 0 32px; font-size: 14px; font-weight: 500; }
+/* ── HERO ── */
+#home {
+position: relative; min-height: 100vh;
+display: flex; align-items: center; justify-content: center;
+overflow: hidden;
+background: linear-gradient(135deg, #78350f 0%, #92400e 30%, #b45309 60%, #d97706 100%);
+}
+.hero-bg-overlay {
+position: absolute; inset: 0;
+background: url('/images/hero-bg.jpg') center/cover;
+opacity: 0.2;
+}
+.hero-pattern {
+position: absolute; inset: 0; opacity: 0.1;
+background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.4'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+}
+.hero-content {
+position: relative; z-index: 10;
+text-align: center; padding: 80px 16px;
+max-width: 896px; margin: 0 auto;
+}
+.hero-badge {
+display: inline-flex; align-items: center; gap: 8px;
+background: var(--amber-100); color: var(--amber-800);
+padding: 8px 16px; border-radius: 9999px;
+font-size: 14px; font-weight: 600;
+margin-bottom: 24px; box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+.hero-h1 {
+font-family: "Playfair Display", serif;
+font-size: clamp(2rem, 6vw, 4.5rem);
+font-weight: 700; color: white;
+margin-bottom: 16px; line-height: 1.15;
+}
+.hero-h1 span { color: var(--amber-300); font-style: italic; }
+.hero-p {
+color: #fef3c7; font-size: clamp(1rem, 2.5vw, 1.25rem);
+margin-bottom: 32px; max-width: 640px; margin-left: auto; margin-right: auto;
+}
+.hero-btns { display: flex; flex-wrap: wrap; gap: 16px; justify-content: center; }
+.btn-wa-hero {
+background: var(--green-500); color: white;
+font-weight: 600; padding: 16px 32px;
+border-radius: 9999px; font-size: 18px;
+text-decoration: none; display: inline-flex;
+align-items: center; gap: 8px;
+box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+transition: background 0.2s, transform 0.15s;
+}
+.btn-wa-hero:hover { background: var(--green-600); transform: scale(1.05); }
+.btn-call-hero {
+background: white; color: var(--amber-800);
+font-weight: 600; padding: 16px 32px;
+border-radius: 9999px; font-size: 18px;
+text-decoration: none; display: inline-flex;
+align-items: center; gap: 8px;
+border: 2px solid var(--amber-300);
+box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+transition: background 0.2s, transform 0.15s;
+}
+.btn-call-hero:hover { background: var(--amber-50); transform: scale(1.05); }
+.hero-stats {
+margin-top: 64px;
+display: grid; grid-template-columns: repeat(3, 1fr);
+gap: 16px; max-width: 384px; margin-left: auto; margin-right: auto;
+}
+.hero-stat {
+text-align: center;
+background: rgba(255,255,255,0.1);
+backdrop-filter: blur(4px);
+border-radius: 16px; padding: 16px 8px;
+border: 1px solid rgba(255,255,255,0.2);
+}
+.hero-stat-val {
+font-family: "Playfair Display", serif;
+font-size: 1.5rem; font-weight: 700;
+color: var(--amber-300);
+}
+.hero-stat-lbl { color: white; font-size: 12px; margin-top: 4px; }
+.scroll-indicator {
+position: absolute; bottom: 32px; left: 50%;
+animation: bounce 1.5s infinite;
+}
+.scroll-indicator svg { color: var(--amber-300); }
+/* ── SECTION SHARED ── */
+.section-tag {
+font-size: 12px; font-weight: 600;
+text-transform: uppercase; letter-spacing: 0.1em;
+color: var(--amber-600); margin-bottom: 8px;
+}
+.section-title {
+font-family: "Playfair Display", serif;
+font-size: clamp(1.6rem, 4vw, 2.25rem);
+font-weight: 700; color: var(--amber-900);
+margin-bottom: 16px;
+}
+.section-divider {
+width: 64px; height: 4px;
+background: var(--amber-500); border-radius: 9999px;
+margin: 16px auto 0;
+}
+/* ── COLLECTIONS ── */
+#collections {
+padding: 64px 16px;
+background: var(--amber-50);
+}
+.collections-grid {
+display: grid;
+grid-template-columns: repeat(2, 1fr);
+gap: 16px; margin-top: 0;
+}
+@media (min-width: 768px) {
+.collections-grid { grid-template-columns: repeat(3, 1fr); gap: 24px; }
+}
+.collection-card {
+position: relative; border-radius: 16px;
+overflow: hidden; box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+cursor: pointer;
+transition: box-shadow 0.3s, transform 0.3s;
+}
+.collection-card:hover { box-shadow: 0 12px 30px rgba(0,0,0,0.2); transform: translateY(-2px); }
+.collection-card .aspect { aspect-ratio: 1/1; overflow: hidden; }
+.collection-card img {
+width: 100%; height: 100%; object-fit: cover;
+transition: transform 0.5s;
+}
+.collection-card:hover img { transform: scale(1.1); }
+.collection-overlay {
+position: absolute; inset: 0;
+background: linear-gradient(to top, rgba(0,0,0,0.8) 0%, rgba(0,0,0,0.15) 50%, transparent 100%);
+}
+.collection-info {
+position: absolute; bottom: 0; left: 0; right: 0;
+padding: 16px; color: white;
+}
+.collection-info p:first-child {
+font-family: "Playfair Display", serif;
+font-weight: 700; font-size: clamp(0.8rem, 2vw, 1rem);
+line-height: 1.3;
+}
+.collection-info p:last-child {
+font-size: 11px; color: #fde68a; margin-top: 4px;
+display: none;
+}
+@media (min-width: 768px) { .collection-info p:last-child { display: block; } }
+.collection-emoji {
+position: absolute; top: 12px; right: 12px;
+font-size: 24px;
+}
+.collections-cta { text-align: center; margin-top: 40px; }
+.btn-amber {
+display: inline-flex; align-items: center; gap: 8px;
+background: var(--amber-700); color: white;
+font-weight: 600; padding: 16px 32px;
+border-radius: 9999px; text-decoration: none;
+transition: background 0.2s, box-shadow 0.2s;
+}
+.btn-amber:hover { background: var(--amber-800); box-shadow: 0 4px 15px rgba(0,0,0,0.2); }
+/* ── ABOUT ── */
+#about { padding: 64px 16px; background: white; }
+.about-grid {
+display: grid; gap: 40px; align-items: center;
+margin-bottom: 56px;
+}
+@media (min-width: 768px) { .about-grid { grid-template-columns: 1fr 1fr; } }
+.about-img {
+border-radius: 24px; box-shadow: 0 20px 60px rgba(0,0,0,0.15);
+width: 100%; object-fit: cover; max-height: 400px;
+}
+.about-h3 {
+font-family: "Playfair Display", serif;
+font-size: 1.5rem; font-weight: 700;
+color: var(--amber-900); margin-bottom: 16px;
+}
+.about-p { color: #4b5563; margin-bottom: 16px; line-height: 1.75; }
+.about-tags { display: flex; flex-wrap: wrap; gap: 10px; }
+.about-tag {
+background: var(--amber-100); color: var(--amber-800);
+font-size: 13px; font-weight: 500;
+padding: 6px 14px; border-radius: 9999px;
+}
+.features-grid {
+display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px;
+}
+@media (min-width: 768px) { .features-grid { grid-template-columns: repeat(3, 1fr); gap: 24px; } }
+.feature-card {
+background: linear-gradient(135deg, var(--amber-50), #fff7ed);
+border: 1px solid var(--amber-100);
+border-radius: 16px; padding: 16px;
+transition: box-shadow 0.2s;
+}
+@media (min-width: 768px) { .feature-card { padding: 24px; } }
+.feature-card:hover { box-shadow: 0 4px 15px rgba(0,0,0,0.08); }
+.feature-icon { font-size: 2rem; margin-bottom: 12px; }
+.feature-title {
+font-weight: 600; color: var(--amber-900);
+font-size: clamp(0.8rem, 2vw, 1rem); margin-bottom: 4px;
+}
+.feature-desc { color: #6b7280; font-size: clamp(11px, 1.5vw, 14px); }
+/* ── REVIEWS ── */
+#reviews {
+padding: 64px 16px;
+background: linear-gradient(135deg, var(--amber-900), var(--orange-900));
+}
+.reviews-header { text-align: center; margin-bottom: 48px; }
+.reviews-header .section-tag { color: var(--amber-300); }
+.reviews-header .section-title { color: white; }
+.reviews-rating { display: flex; align-items: center; justify-content: center; gap: 12px; margin-bottom: 8px; }
+.reviews-score {
+font-family: "Playfair Display", serif;
+font-size: 2rem; font-weight: 700; color: var(--amber-300);
+}
+.reviews-count { color: var(--amber-200); font-size: 14px; }
+.reviews-divider {
+width: 64px; height: 4px;
+background: var(--amber-400); border-radius: 9999px;
+margin: 16px auto 0;
+}
+.reviews-grid {
+display: grid; gap: 16px;
+grid-template-columns: 1fr;
+}
+@media (min-width: 768px) { .reviews-grid { grid-template-columns: repeat(2, 1fr); gap: 24px; } }
+@media (min-width: 1024px) { .reviews-grid { grid-template-columns: repeat(3, 1fr); } }
+.review-card {
+background: white; border-radius: 16px;
+padding: 20px; box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+transition: box-shadow 0.2s;
+}
+.review-card:hover { box-shadow: 0 8px 25px rgba(0,0,0,0.15); }
+.review-header { display: flex; align-items: center; gap: 12px; margin-bottom: 12px; }
+.review-avatar {
+width: 40px; height: 40px; border-radius: 50%;
+background: var(--amber-600); color: white;
+font-weight: 700; font-size: 13px;
+display: flex; align-items: center; justify-content: center;
+flex-shrink: 0;
+}
+.review-name { font-weight: 600; color: #1f2937; font-size: 14px; }
+.review-date { color: #9ca3af; font-size: 12px; }
+.review-google { margin-left: auto; }
+.stars { display: flex; gap: 2px; }
+.star { font-size: 14px; color: #fbbf24; }
+.star.empty { color: #d1d5db; }
+.review-text {
+color: #4b5563; font-size: 13px; line-height: 1.6; margin-top: 10px;
+display: -webkit-box; -webkit-line-clamp: 4;
+-webkit-box-orient: vertical; overflow: hidden;
+}
+.reviews-cta { text-align: center; margin-top: 40px; }
+.btn-white {
+display: inline-flex; align-items: center; gap: 8px;
+background: white; color: var(--amber-800);
+font-weight: 600; padding: 12px 24px;
+border-radius: 9999px; text-decoration: none;
+transition: background 0.2s;
+}
+.btn-white:hover { background: var(--amber-50); }
+/* ── HOURS ── */
+.hours-section { padding: 48px 16px; background: var(--amber-50); }
+.hours-card {
+max-width: 640px; margin: 0 auto;
+background: white; border-radius: 24px;
+overflow: hidden; box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+}
+.hours-header {
+background: var(--amber-700); padding: 20px 24px;
+color: white; display: flex; align-items: center; gap: 12px;
+}
+.hours-icon {
+width: 40px; height: 40px; background: var(--amber-600);
+border-radius: 12px; display: flex; align-items: center;
+justify-content: center; font-size: 20px; flex-shrink: 0;
+}
+.hours-title { font-family: "Playfair Display", serif; font-weight: 700; font-size: 18px; }
+.hours-status { color: var(--amber-200); font-size: 13px; }
+.hours-status span { color: #86efac; font-weight: 600; }
+.hours-toggle {
+margin-left: auto; background: none; border: none;
+cursor: pointer; color: var(--amber-200);
+display: flex; align-items: center;
+transition: color 0.2s;
+}
+.hours-toggle:hover { color: white; }
+.hours-toggle svg { transition: transform 0.3s; }
+.hours-toggle.open svg { transform: rotate(180deg); }
+.hours-body { display: none; padding: 16px 24px; }
+.hours-body.open { display: block; }
+.hours-row {
+display: flex; justify-content: space-between;
+padding: 10px 0; border-bottom: 1px solid #f3f4f6;
+font-size: 14px; color: #4b5563;
+}
+.hours-row:last-child { border-bottom: none; }
+.hours-row.today { color: var(--amber-700); font-weight: 600; }
+/* ── CONTACT ── */
+#contact { padding: 64px 16px; background: white; }
+.contact-grid {
+display: grid; gap: 32px; align-items: start;
+}
+@media (min-width: 768px) { .contact-grid { grid-template-columns: 1fr 1fr; } }
+.contact-cards { display: flex; flex-direction: column; gap: 16px; }
+.contact-card {
+display: flex; align-items: flex-start; gap: 16px;
+padding: 20px; background: var(--amber-50);
+border-radius: 16px; text-decoration: none;
+transition: background 0.2s;
+}
+a.contact-card:hover { background: var(--amber-100); }
+.contact-card-icon {
+width: 48px; height: 48px; background: var(--amber-600);
+border-radius: 12px; display: flex; align-items: center;
+justify-content: center; font-size: 22px; flex-shrink: 0;
+color: white;
+}
+.contact-card-icon.green { background: var(--green-500); }
+.contact-label { font-weight: 600; color: var(--amber-900); margin-bottom: 4px; }
+.contact-val { color: #4b5563; font-size: 14px; line-height: 1.5; }
+.contact-link-hint { color: var(--amber-600); font-size: 12px; margin-top: 4px; }
+a.contact-card:hover .contact-link-hint { text-decoration: underline; }
+.hours-card-contact {
+background: var(--amber-50); padding: 20px;
+border-radius: 16px; display: flex; align-items: flex-start; gap: 16px;
+}
+.map-embed {
+border-radius: 24px; overflow: hidden;
+box-shadow: 0 8px 30px rgba(0,0,0,0.12);
+border: 4px solid var(--amber-100);
+}
+.map-embed iframe { display: block; }
+.action-btns {
+margin-top: 32px;
+display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px;
+}
+@media (min-width: 768px) { .action-btns { grid-template-columns: repeat(4, 1fr); } }
+.action-btn {
+text-align: center; padding: 12px;
+border-radius: 12px; font-weight: 600;
+font-size: 14px; text-decoration: none;
+transition: opacity 0.2s; box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+}
+.action-btn:hover { opacity: 0.9; }
+.btn-call-act { background: var(--amber-600); color: white; }
+.btn-wa-act { background: var(--green-500); color: white; }
+.btn-dir-act { background: #2563eb; color: white; }
+.btn-rev-act { background: #eab308; color: white; }
+/* ── FLOATING WHATSAPP ── */
+.floating-wa {
+position: fixed; bottom: 24px; right: 16px; z-index: 50;
+background: var(--green-500); color: white;
+border-radius: 9999px; padding: 16px;
+text-decoration: none;
+box-shadow: 0 4px 20px rgba(34,197,94,0.5);
+display: flex; align-items: center; gap: 8px;
+transition: background 0.2s, transform 0.15s;
+}
+.floating-wa:hover { background: var(--green-600); transform: scale(1.1); }
+.floating-wa:active { transform: scale(0.95); }
+.floating-wa span { font-size: 14px; font-weight: 600; display: none; }
+@media (min-width: 640px) { .floating-wa span { display: block; } }
+/* ── FOOTER ── */
+footer {
+background: var(--amber-950); color: var(--amber-100);
+padding: 48px 16px;
+}
+.footer-inner { max-width: 1152px; margin: 0 auto; }
+.footer-grid {
+display: grid; gap: 32px; margin-bottom: 32px;
+}
+@media (min-width: 768px) { .footer-grid { grid-template-columns: repeat(3, 1fr); } }
+.footer-brand-logo {
+display: flex; align-items: center; gap: 12px; margin-bottom: 16px;
+}
+.footer-logo-img {
+width: 48px; height: 48px; border-radius: 50%;
+border: 2px solid var(--amber-500); overflow: hidden;
+display: flex; align-items: center; justify-content: center;
+font-size: 22px; background: var(--amber-900);
+}
+.footer-brand-name {
+font-family: "Playfair Display", serif;
+font-weight: 700; color: var(--amber-300); font-size: 18px;
+}
+.footer-brand-sub { color: var(--amber-400); font-size: 14px; }
+.footer-desc { color: var(--amber-200); font-size: 14px; line-height: 1.7; }
+.footer-rating { display: flex; align-items: center; gap: 8px; margin-top: 16px; }
+.footer-rating-text { color: var(--amber-300); font-size: 14px; font-weight: 600; }
+.footer-heading {
+font-family: "Playfair Display", serif;
+font-weight: 700; color: var(--amber-300);
+font-size: 18px; margin-bottom: 16px;
+}
+.footer-links { list-style: none; display: flex; flex-direction: column; gap: 8px; }
+.footer-links a {
+color: var(--amber-200); font-size: 14px; text-decoration: none;
+transition: color 0.2s;
+}
+.footer-links a:hover { color: var(--amber-400); }
+.footer-contact-list { list-style: none; display: flex; flex-direction: column; gap: 12px; }
+.footer-contact-list li { display: flex; align-items: flex-start; gap: 8px; font-size: 14px; color: var(--amber-200); }
+.footer-contact-list a { color: var(--amber-200); text-decoration: none; transition: color 0.2s; }
+.footer-contact-list a:hover { color: var(--amber-400); }
+.footer-bottom {
+border-top: 1px solid var(--amber-800); padding-top: 24px; text-align: center;
+}
+.footer-copy { color: var(--amber-400); font-size: 14px; }
+.footer-addr { color: var(--amber-600); font-size: 12px; margin-top: 4px; }
+/* ── UTIL ── */
+.max-w-6xl { max-width: 1152px; margin: 0 auto; }
+.text-center { text-align: center; }
+.mb-12 { margin-bottom: 48px; }
+</style>
+</head>
+<body>
+<nav id="navbar">
+<div class="nav-inner">
+<a href="#home" class="nav-logo">
+<div class="nav-logo-img">🪙</div>
+<div>
+<p class="nav-brand-name">Sri Shiddhi Vinayak</p>
+<p class="nav-brand-sub">Jewellers</p>
+</div>
+</a>
+<div class="nav-links">
+<a href="#home">Home</a>
+<a href="#collections">Collections</a>
+<a href="#about">About Us</a>
+<a href="#reviews">Reviews</a>
+<a href="#contact">Contact</a>
+<a href="https://wa.me/919696215890" target="_blank" rel="noopener noreferrer" class="nav-wa-btn">WhatsApp Us</a>
+</div>
+<button class="hamburger" id="menu-btn" aria-label="Toggle menu">
+<svg id="icon-open" width="24" height="24" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+</svg>
+<svg id="icon-close" width="24" height="24" fill="none" stroke="currentColor" viewBox="0 0 24 24" style="display:none">
+<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+</svg>
+</button>
+</div>
+<div id="mobile-menu">
+<div class="mobile-menu-inner">
+<a href="#home" onclick="closeMenu()">Home</a>
+<a href="#collections" onclick="closeMenu()">Collections</a>
+<a href="#about" onclick="closeMenu()">About Us</a>
+<a href="#reviews" onclick="closeMenu()">Reviews</a>
+<a href="#contact" onclick="closeMenu()">Contact</a>
+<a href="https://wa.me/919696215890" target="_blank" rel="noopener noreferrer" class="mobile-wa-btn">💬 WhatsApp Us</a>
+</div>
+</div>
+</nav>
+<div class="announcement-bar" style="margin-top: 64px;">
+<div class="marquee-track animate-marquee">
+<span>🌟 Open Daily 10 AM – 9 PM &nbsp;|&nbsp; 📍 Shivpur, Varanasi &nbsp;|&nbsp; 📞 096962 15890 &nbsp;|&nbsp; 💎 Gold • Diamond • Silver • Bridal Jewellery &nbsp;|&nbsp; ⭐ 5.0 Rated on Google • 223 Reviews &nbsp;|&nbsp;</span>
+<span>🌟 Open Daily 10 AM – 9 PM &nbsp;|&nbsp; 📍 Shivpur, Varanasi &nbsp;|&nbsp; 📞 096962 15890 &nbsp;|&nbsp; 💎 Gold • Diamond • Silver • Bridal Jewellery &nbsp;|&nbsp; ⭐ 5.0 Rated on Google • 223 Reviews &nbsp;|&nbsp;</span>
+<span>🌟 Open Daily 10 AM – 9 PM &nbsp;|&nbsp; 📍 Shivpur, Varanasi &nbsp;|&nbsp; 📞 096962 15890 &nbsp;|&nbsp; 💎 Gold • Diamond • Silver • Bridal Jewellery &nbsp;|&nbsp; ⭐ 5.0 Rated on Google • 223 Reviews &nbsp;|&nbsp;</span>
+</div>
+</div>
+<section id="home">
+<div class="hero-bg-overlay"></div>
+<div class="hero-pattern"></div>
+<div class="hero-content">
+<div class="hero-badge">
+<span>⭐</span>
+<span>5.0 Rating • 223 Reviews • Varanasi's Trusted Jeweller</span>
+</div>
+<h1 class="hero-h1">
+Sri Shiddhi Vinayak<br>
+<span>Jewellers</span>
+</h1>
+<p class="hero-p">
+Timeless jewellery crafted with love & tradition in the heart of Varanasi.
+Your destination for Gold, Diamond & Bridal Jewellery.
+</p>
+<div class="hero-btns">
+<a href="https://wa.me/919696215890" target="_blank" rel="noopener noreferrer" class="btn-wa-hero">
+<svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.125.554 4.122 1.528 5.858L.057 23.804a.75.75 0 00.92.92l5.946-1.471A11.943 11.943 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.75a9.722 9.722 0 01-4.953-1.356l-.355-.212-3.671.908.923-3.584-.232-.368A9.718 9.718 0 012.25 12C2.25 6.615 6.615 2.25 12 2.25S21.75 6.615 21.75 12 17.385 21.75 12 21.75z"/></svg>
+WhatsApp Us
+</a>
+<a href="tel:09696215890" class="btn-call-hero">
+<svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+Call Now
+</a>
+</div>
+<div class="hero-stats">
+<div class="hero-stat"><p class="hero-stat-val">5.0</p><p class="hero-stat-lbl">Rating</p></div>
+<div class="hero-stat"><p class="hero-stat-val">223+</p><p class="hero-stat-lbl">Reviews</p></div>
+<div class="hero-stat"><p class="hero-stat-val">10+</p><p class="hero-stat-lbl">Years</p></div>
+</div>
+</div>
+<div class="scroll-indicator">
+<svg width="24" height="24" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+</svg>
+</div>
+</section>
+<section id="collections">
+<div class="max-w-6xl">
+<div class="text-center mb-12">
+<p class="section-tag">Our Speciality</p>
+<h2 class="section-title">Timeless Collections</h2>
+<p style="color:#4b5563;max-width:480px;margin:0 auto;">Discover our exquisite range of handcrafted jewellery — from traditional to contemporary designs</p>
+<div class="section-divider"></div>
+</div>
+<div class="collections-grid">
+<div class="collection-card">
+<div class="aspect"><img src="https://images.pexels.com/photos/5820156/pexels-photo-5820156.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940" alt="Necklaces & Sets" loading="lazy"></div>
+<div class="collection-overlay"></div>
+<div class="collection-info"><p>Necklaces & Sets</p><p>Exquisite handcrafted gold necklaces for every occasion</p></div>
+<div class="collection-emoji">📿</div>
+</div>
+<div class="collection-card">
+<div class="aspect"><img src="https://images.pexels.com/photos/7251792/pexels-photo-7251792.png?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940" alt="Bangles & Kadas" loading="lazy"></div>
+<div class="collection-overlay"></div>
+<div class="collection-info"><p>Bangles & Kadas</p><p>Traditional & modern gold bangles crafted to perfection</p></div>
+<div class="collection-emoji">⭕</div>
+</div>
+<div class="collection-card">
+<div class="aspect"><img src="https://images.pexels.com/photos/8306529/pexels-photo-8306529.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940" alt="Rings" loading="lazy"></div>
+<div class="collection-overlay"></div>
+<div class="collection-info"><p>Rings</p><p>Elegant rings in gold, diamond & gemstone settings</p></div>
+<div class="collection-emoji">💍</div>
+</div>
+<div class="collection-card">
+<div class="aspect"><img src="https://images.pexels.com/photos/12811080/pexels-photo-12811080.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940" alt="Earrings" loading="lazy"></div>
+<div class="collection-overlay"></div>
+<div class="collection-info"><p>Earrings</p><p>Stunning earrings from traditional jhumkas to modern studs</p></div>
+<div class="collection-emoji">✨</div>
+</div>
+<div class="collection-card">
+<div class="aspect"><img src="https://images.pexels.com/photos/35059564/pexels-photo-35059564.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940" alt="Bridal Sets" loading="lazy"></div>
+<div class="collection-overlay"></div>
+<div class="collection-info"><p>Bridal Sets</p><p>Complete bridal jewellery sets for your special day</p></div>
+<div class="collection-emoji">👰</div>
+</div>
+<div class="collection-card">
+<div class="aspect"><img src="https://images.pexels.com/photos/30746014/pexels-photo-30746014.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940" alt="Diamonds" loading="lazy"></div>
+<div class="collection-overlay"></div>
+<div class="collection-info"><p>Diamonds</p><p>Certified diamond jewellery of exceptional brilliance</p></div>
+<div class="collection-emoji">💎</div>
+</div>
+</div>
+<div class="collections-cta">
+<a href="https://wa.me/919696215890?text=Hello! I'm interested in your jewellery collection." target="_blank" rel="noopener noreferrer" class="btn-amber">
+Enquire About Collections
+<svg width="16" height="16" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+</a>
+</div>
+</div>
+</section>
+<section id="about">
+<div class="max-w-6xl">
+<div class="text-center mb-12">
+<p class="section-tag">Who We Are</p>
+<h2 class="section-title">About Sri Shiddhi Vinayak Jewellers</h2>
+<div class="section-divider"></div>
+</div>
+<div class="about-grid">
+<div>
+<img src="https://images.pexels.com/photos/5856079/pexels-photo-5856079.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940" alt="Traditional Indian Jewellery" class="about-img" loading="lazy">
+</div>
+<div>
+<h3 class="about-h3">Varanasi's Premier Jewellery Destination</h3>
+<p class="about-p">Nestled in the heart of Shivpur, Varanasi, <strong>Sri Shiddhi Vinayak Jewellers</strong> has been the most trusted name in gold and diamond jewellery. We take pride in offering an extensive collection of exquisitely crafted ornaments that celebrate the rich cultural heritage of India.</p>
+<p class="about-p">From traditional temple jewellery to contemporary designer pieces, our skilled artisans pour their heart into every creation. We are blessed by Lord Ganesha (Shiddhi Vinayak) and committed to bringing prosperity and beauty into your life through our precious jewellery.</p>
+<div class="about-tags">
+<span class="about-tag">✓ BIS Hallmarked Gold</span>
+<span class="about-tag">✓ IGI Certified Diamonds</span>
+<span class="about-tag">✓ Custom Orders</span>
+<span class="about-tag">✓ Easy Exchange</span>
+</div>
+</div>
+</div>
+<div class="features-grid">
+<div class="feature-card"><div class="feature-icon">🏆</div><p class="feature-title">Trusted Since Decades</p><p class="feature-desc">A legacy of trust and excellence in fine jewellery craftsmanship</p></div>
+<div class="feature-card"><div class="feature-icon">💯</div><p class="feature-title">100% Purity Guaranteed</p><p class="feature-desc">Hallmarked gold and certified diamonds with authenticity guarantee</p></div>
+<div class="feature-card"><div class="feature-icon">💍</div><p class="feature-title">Custom Designs</p><p class="feature-desc">Get your dream jewellery crafted to your exact specifications</p></div>
+<div class="feature-card"><div class="feature-icon">🤝</div><p class="feature-title">Honest Pricing</p><p class="feature-desc">Transparent pricing with no hidden charges, just pure value</p></div>
+<div class="feature-card"><div class="feature-icon">👰</div><p class="feature-title">Bridal Specialists</p><p class="feature-desc">Complete bridal sets curated for your most special day</p></div>
+<div class="feature-card"><div class="feature-icon">🔧</div><p class="feature-title">Expert Craftsmanship</p><p class="feature-desc">Skilled artisans dedicated to perfection in every piece</p></div>
+</div>
+</div>
+</section>
+<section id="reviews">
+<div class="max-w-6xl">
+<div class="reviews-header">
+<p class="section-tag">What Our Customers Say</p>
+<h2 class="section-title" style="color:white;">Google Reviews</h2>
+<div class="reviews-rating">
+<div class="stars">
+<span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+</div>
+<span class="reviews-score">5.0</span>
+</div>
+<p class="reviews-count">Based on 223 Google Reviews</p>
+<div class="reviews-divider"></div>
+</div>
+<div class="reviews-grid">
+<div class="review-card">
+<div class="review-header">
+<div class="review-avatar">PS</div>
+<div><p class="review-name">Priya Sharma</p><p class="review-date">2 months ago</p></div>
+<div class="review-google"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg></div>
+</div>
+<div class="stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div>
+<p class="review-text">Absolutely wonderful experience! The jewellery collection is exquisite and the staff is very helpful. Got my bridal set from here and it was perfect. Highly recommended!</p>
+</div>
+<div class="review-card">
+<div class="review-header">
+<div class="review-avatar">RG</div>
+<div><p class="review-name">Rahul Gupta</p><p class="review-date">3 months ago</p></div>
+<div class="review-google"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg></div>
+</div>
+<div class="stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div>
+<p class="review-text">Best jewellery store in Varanasi. The quality of gold is pure and the designs are beautiful. Very trustworthy and professional. Will definitely visit again.</p>
+</div>
+<div class="review-card">
+<div class="review-header">
+<div class="review-avatar">SD</div>
+<div><p class="review-name">Sunita Devi</p><p class="review-date">1 month ago</p></div>
+<div class="review-google"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg></div>
+</div>
+<div class="stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div>
+<p class="review-text">Amazing collection of traditional jewellery. Got my daughter's wedding jewellery from here. The team was very patient and helped us choose the perfect pieces.</p>
+</div>
+<div class="review-card">
+<div class="review-header">
+<div class="review-avatar">AM</div>
+<div><p class="review-name">Amit Mishra</p><p class="review-date">5 months ago</p></div>
+<div class="review-google"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg></div>
+</div>
+<div class="stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div>
+<p class="review-text">Excellent service and genuine quality. The prices are very competitive and the craftsmanship is top notch. I've been their loyal customer for years.</p>
+</div>
+<div class="review-card">
+<div class="review-header">
+<div class="review-avatar">KS</div>
+<div><p class="review-name">Kavita Singh</p><p class="review-date">2 weeks ago</p></div>
+<div class="review-google"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg></div>
+</div>
+<div class="stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div>
+<p class="review-text">Sri Shiddhi Vinayak Jewellers is our family's trusted jewellery store. They have an amazing range of gold and diamond jewellery. Truly a 5-star experience!</p>
+</div>
+<div class="review-card">
+<div class="review-header">
+<div class="review-avatar">DY</div>
+<div><p class="review-name">Deepak Yadav</p><p class="review-date">4 months ago</p></div>
+<div class="review-google"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg></div>
+</div>
+<div class="stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div>
+<p class="review-text">Great variety of designs and competitive pricing. The staff is knowledgeable and guides you to make the best choice. Very satisfied with my purchase.</p>
+</div>
+</div>
+<div class="reviews-cta">
+<a href="https://www.google.com/maps/search/Sri+Shiddhi+Vinayak+Jewellers+Varanasi" target="_blank" rel="noopener noreferrer" class="btn-white">
+View All Reviews on Google
+<svg width="16" height="16" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+</a>
+</div>
+</div>
+</section>
+<div class="hours-section">
+<div class="hours-card">
+<div class="hours-header">
+<div class="hours-icon">🕙</div>
+<div>
+<p class="hours-title">Opening Hours</p>
+<p class="hours-status"><span>Open</span> · Closes 9 PM</p>
+</div>
+<button class="hours-toggle" id="hours-btn" aria-label="Toggle hours">
+<svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+</svg>
+</button>
+</div>
+<div class="hours-body" id="hours-body">
+<div class="hours-row" id="row-Sunday"><span>Sunday</span><span>10:00 AM – 9:00 PM</span></div>
+<div class="hours-row" id="row-Monday"><span>Monday</span><span>10:00 AM – 9:00 PM</span></div>
+<div class="hours-row" id="row-Tuesday"><span>Tuesday</span><span>10:00 AM – 9:00 PM</span></div>
+<div class="hours-row" id="row-Wednesday"><span>Wednesday</span><span>10:00 AM – 9:00 PM</span></div>
+<div class="hours-row" id="row-Thursday"><span>Thursday</span><span>10:00 AM – 9:00 PM</span></div>
+<div class="hours-row" id="row-Friday"><span>Friday</span><span>10:00 AM – 9:00 PM</span></div>
+<div class="hours-row" id="row-Saturday"><span>Saturday</span><span>10:00 AM – 9:00 PM</span></div>
+</div>
+</div>
+</div>
+<section id="contact">
+<div class="max-w-6xl">
+<div class="text-center mb-12">
+<p class="section-tag">Find Us</p>
+<h2 class="section-title">Visit Our Store</h2>
+<div class="section-divider"></div>
+</div>
+<div class="contact-grid">
+<div class="contact-cards">
+<a href="https://www.google.com/maps/search/S29/93+94A+Shivpur+Varanasi+Uttar+Pradesh+221003" target="_blank" rel="noopener noreferrer" class="contact-card">
+<div class="contact-card-icon">📍</div>
+<div>
+<p class="contact-label">Our Address</p>
+<p class="contact-val">S29/93, 94A, Shivpur, Varanasi, Uttar Pradesh 221003</p>
+<p class="contact-link-hint">Get Directions →</p>
+</div>
+</a>
+<a href="tel:09696215890" class="contact-card">
+<div class="contact-card-icon">📞</div>
+<div>
+<p class="contact-label">Call Us</p>
+<p class="contact-val">09696215890</p>
+<p class="contact-link-hint">Tap to call →</p>
+</div>
+</a>
+<a href="https://wa.me/919696215890?text=Hello! I'd like to enquire about your jewellery." target="_blank" rel="noopener noreferrer" class="contact-card">
+<div class="contact-card-icon green">💬</div>
+<div>
+<p class="contact-label">WhatsApp</p>
+<p class="contact-val">Chat with us on WhatsApp</p>
+<p class="contact-link-hint" style="color:#16a34a;">Open WhatsApp →</p>
+</div>
+</a>
+<div class="contact-card" style="cursor:default;">
+<div class="contact-card-icon">🕙</div>
+<div>
+<p class="contact-label">Opening Hours</p>
+<p class="contact-val" style="color:#16a34a;font-weight:600;">Open Daily</p>
+<p class="contact-val">10:00 AM – 9:00 PM (All Days)</p>
+</div>
+</div>
+</div>
+<div>
+<div class="map-embed">
+<iframe
+title="Sri Shiddhi Vinayak Jewellers Location"
+src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3607.5505!2d82.9938!3d25.3394!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x398e2dfe04fae809%3A0xe5b6d84978baf0a3!2sShivpur%2C%20Varanasi%2C%20Uttar%20Pradesh%20221003!5e0!3m2!1sen!2sin!4v1710000000000!5m2!1sen!2sin"
+width="100%" height="380" style="border:0;" allowfullscreen loading="lazy"
+referrerpolicy="no-referrer-when-downgrade">
+</iframe>
+</div>
+</div>
+</div>
+<div class="action-btns">
+<a href="tel:09696215890" class="action-btn btn-call-act">📞 Call</a>
+<a href="https://wa.me/919696215890" target="_blank" rel="noopener noreferrer" class="action-btn btn-wa-act">💬 WhatsApp</a>
+<a href="https://www.google.com/maps/search/S29/93+94A+Shivpur+Varanasi" target="_blank" rel="noopener noreferrer" class="action-btn btn-dir-act">🗺️ Directions</a>
+<a href="https://www.google.com/maps/search/Sri+Shiddhi+Vinayak+Jewellers+Varanasi" target="_blank" rel="noopener noreferrer" class="action-btn btn-rev-act">⭐ Review</a>
+</div>
+</div>
+</section>
+<footer>
+<div class="footer-inner">
+<div class="footer-grid">
+<div>
+<div class="footer-brand-logo">
+<div class="footer-logo-img">🪙</div>
+<div>
+<p class="footer-brand-name">Sri Shiddhi Vinayak</p>
+<p class="footer-brand-sub">Jewellers</p>
+</div>
+</div>
+<p class="footer-desc">Your trusted destination for exquisite gold, diamond, and silver jewellery in Varanasi. Crafted with love, blessed by Lord Ganesha.</p>
+<div class="footer-rating">
+<div class="stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div>
+<span class="footer-rating-text">5.0 (223 Reviews)</span>
+</div>
+</div>
+<div>
+<h4 class="footer-heading">Quick Links</h4>
+<ul class="footer-links">
+<li><a href="#home">→ Home</a></li>
+<li><a href="#collections">→ Collections</a></li>
+<li><a href="#about">→ About Us</a></li>
+<li><a href="#reviews">→ Reviews</a></li>
+<li><a href="#contact">→ Contact</a></li>
+</ul>
+</div>
+<div>
+<h4 class="footer-heading">Contact Us</h4>
+<ul class="footer-contact-list">
+<li><span>📍</span><span>S29/93, 94A, Shivpur, Varanasi, Uttar Pradesh 221003</span></li>
+<li><span>📞</span><a href="tel:09696215890">09696215890</a></li>
+<li><span>💬</span><a href="https://wa.me/919696215890" target="_blank" rel="noopener noreferrer">WhatsApp Us</a></li>
+<li><span>🕙</span><span>Open Daily: 10 AM – 9 PM</span></li>
+</ul>
+</div>
+</div>
+<div class="footer-bottom">
+<p class="footer-copy">© <span id="year"></span> Sri Shiddhi Vinayak Jewellers, Varanasi. All rights reserved.</p>
+<p class="footer-addr">S29/93, 94A, Shivpur, Varanasi, Uttar Pradesh 221003</p>
+</div>
+</div>
+</footer>
+<a href="https://wa.me/919696215890?text=Hello! I'd like to know more about your jewellery." target="_blank" rel="noopener noreferrer" class="floating-wa">
+<svg width="24" height="24" fill="currentColor" viewBox="0 0 24 24">
+<path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/>
+<path d="M12 0C5.373 0 0 5.373 0 12c0 2.125.554 4.122 1.528 5.858L.057 23.804a.75.75 0 00.92.92l5.946-1.471A11.943 11.943 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.75a9.722 9.722 0 01-4.953-1.356l-.355-.212-3.671.908.923-3.584-.232-.368A9.718 9.718 0 012.25 12C2.25 6.615 6.615 2.25 12 2.25S21.75 6.615 21.75 12 17.385 21.75 12 21.75z"/>
+</svg>
+<span>Chat with us</span>
+</a>
+<script>
+// Year
+document.getElementById('year').textContent = new Date().getFullYear();
+// Navbar scroll
+const navbar = document.getElementById('navbar');
+window.addEventListener('scroll', () => {
+navbar.classList.toggle('scrolled', window.scrollY > 50);
+});
+// Mobile menu
+const menuBtn = document.getElementById('menu-btn');
+const mobileMenu = document.getElementById('mobile-menu');
+const iconOpen = document.getElementById('icon-open');
+const iconClose = document.getElementById('icon-close');
+let menuOpen = false;
+menuBtn.addEventListener('click', () => {
+menuOpen = !menuOpen;
+mobileMenu.classList.toggle('open', menuOpen);
+iconOpen.style.display = menuOpen ? 'none' : 'block';
+iconClose.style.display = menuOpen ? 'block' : 'none';
+});
+function closeMenu() {
+menuOpen = false;
+mobileMenu.classList.remove('open');
+iconOpen.style.display = 'block';
+iconClose.style.display = 'none';
+}
+// Hours toggle
+const hoursBtn = document.getElementById('hours-btn');
+const hoursBody = document.getElementById('hours-body');
+let hoursOpen = false;
+hoursBtn.addEventListener('click', () => {
+hoursOpen = !hoursOpen;
+hoursBody.classList.toggle('open', hoursOpen);
+hoursBtn.classList.toggle('open', hoursOpen);
+});
+// Highlight today
+const days = ['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+const today = days[new Date().getDay()];
+const todayRow = document.getElementById('row-' + today);
+if (todayRow) {
+todayRow.classList.add('today');
+todayRow.querySelector('span').textContent = today + ' (Today)';
+}
+</script>
+</body>
+</html>
